@@ -4,6 +4,10 @@ An interactive, copy-protected web-based **HTML Practical Lab Manual** designed 
 
 Each practical introduces **one new HTML concept at a time** with explanatory comments and a realistic **browser-frame expected output**, making it ideal for both classroom projection and student self-practice.
 
+## Live Demo
+
+**[Open the Live HTML Practical Lab Manual](https://santosh312-dev.github.io/11_HTML_Practical_LAB_Manual/)**
+
 ---
 
 ## Features
@@ -12,7 +16,7 @@ Each practical introduces **one new HTML concept at a time** with explanatory co
 - **Copy-Protected Code Blocks:** Source code is rendered onto HTML5 `<canvas>` elements with syntax highlighting, combined with CSS/JS copy, right-click, and shortcut blocking so students type and practice the code themselves.
 - **Realistic Expected Outputs:** Displays browser-frame previews with tabs, file paths, graphics (Himalayan background, Mount Everest image with broken-image `alt` simulator), and HTML5 audio/video mockups.
 - **Projector & Seminar Hall Mode:** Switch between **All 18 Practicals** and single-slide **Projector Mode** (with keyboard arrow navigation), plus a **Large (Hall)** font toggle for big classrooms.
-- **Zero Dependencies:** Built with pure HTML, CSS, and JavaScript — ready to host directly on GitHub Pages.
+- **Zero Dependencies:** Built with pure HTML, CSS, and JavaScript — hosted directly on GitHub Pages.
 
 ---
 
@@ -53,12 +57,11 @@ Each practical introduces **one new HTML concept at a time** with explanatory co
 
 ---
 
-## How to Host on GitHub Pages
+## How to Run Locally or Host
 
-1. Upload `index.html`, `style.css`, and `script.js` to your GitHub repository.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment → Branch**, select **`main`** and folder **`/ (root)`**, then click **Save**.
-4. Share the generated `https://<your-username>.github.io/<repo-name>/` link with your students.
+1. Clone or download this repository and open `index.html` in any modern web browser.
+2. To host your own copy on GitHub Pages, go to **Settings → Pages**, select branch **`main`** and folder **`/ (root)`**, and click **Save**.
+3. Live version: [https://santosh312-dev.github.io/11_HTML_Practical_LAB_Manual/](https://santosh312-dev.github.io/11_HTML_Practical_LAB_Manual/)
 
 ---
 

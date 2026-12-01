@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grade 11 (CDC Nepal) — HTML Practical Lab Manual</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body oncontextmenu="return false;">
+
+  <header class="top-bar">
+    <div class="header-inner">
+      <div>
+        <div class="eyebrow">GRADE 11 • CDC CURRICULUM NEPAL • WEB TECHNOLOGY – I</div>
+        <h1>HTML Practical Lab Manual (18 Practicals)</h1>
+        <p class="subtitle">Step-by-step HTML exercises introducing one concept per file, with comments and expected browser outputs.</p>
+      </div>
+      <div class="controls">
+        <select id="jumpSelect" aria-label="Jump to Practical"></select>
+        <button id="modeBtn" type="button">Projector Mode</button>
+        <button id="fontBtn" type="button">Font: Normal</button>
+      </div>
+    </div>
+  </header>
+
+  <nav id="projectorNav" class="projector-nav hidden">
+    <button id="prevBtn" type="button">← Previous</button>
+    <span id="slideCounter">Practical 1 of 18</span>
+    <button id="nextBtn" type="button">Next →</button>
+  </nav>
+
+  <main id="manualContainer" class="container"></main>
+
+  <footer class="site-footer">
+    Grade 11 (CDC Nepal) — HTML Practical Lab Manual &nbsp;|&nbsp; Prepared by - Santosh Sharma (youtube.com/makeeasyy)
+  </footer>
+
+  <div id="copyToast" class="toast" aria-live="polite">
+    Copying is disabled — please type the HTML code yourself to practice!
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -12,10 +12,10 @@ Each practical introduces **one new HTML concept at a time** with explanatory co
 
 ## Features
 
-- **18 Step-by-Step Practicals:** Progresses gradually from basic HTML document structure to tables, forms, and HTML5 multimedia.
+- **19 Step-by-Step Practicals:** Progresses gradually from basic HTML document structure to tables, forms, HTML5 multimedia, and internal, same-page bookmark, and external links.
 - **Copy-Protected Code Blocks:** Source code is rendered onto HTML5 `<canvas>` elements with syntax highlighting, combined with CSS/JS copy, right-click, and shortcut blocking so students type and practice the code themselves.
-- **Realistic Expected Outputs:** Displays browser-frame previews with tabs, file paths, graphics (Himalayan background, Mount Everest image with broken-image `alt` simulator), and HTML5 audio/video mockups.
-- **Projector & Seminar Hall Mode:** Switch between **All 18 Practicals** and single-slide **Projector Mode** (with keyboard arrow navigation), plus a **Large (Hall)** font toggle for big classrooms.
+- **Realistic Expected Outputs:** Displays browser-frame previews with tabs, file paths, graphics (Himalayan background, Mount Everest image with broken-image `alt` simulator), a scrollable Top/Bottom bookmark link demo, and HTML5 audio/video mockups.
+- **Projector & Seminar Hall Mode:** Switch between **All 19 Practicals** and single-slide **Projector Mode** (with keyboard arrow navigation), plus a **Large (Hall)** font toggle for big classrooms.
 - **Zero Dependencies:** Built with pure HTML, CSS, and JavaScript — hosted directly on GitHub Pages.
 
 ---
@@ -39,9 +39,10 @@ Each practical introduces **one new HTML concept at a time** with explanatory co
 | 13 | `13_definition_list.html` | Definition List | `<dl>`, `<dt>`, `<dd>` |
 | 14 | `14_basic_table.html` | Basic HTML Table | `<table>`, `<tr>`, `<th>`, `<td>`, `border` |
 | 15 | `15_table_span.html` | Table Cell Merging | `colspan`, `rowspan`, `cellpadding`, `cellspacing` |
-| 16 | `16_form_basic.html` | Basic HTML Form | `<form>`, `<input>` (`text`, `password`, `submit`, `reset`) |
+| 16 | `16_form_basic.html` | HTML Form (Inputs, Email, DOB, Gender, State & Hobbies) | `<form>`, `<input>` (`text`, `password`, `email`, `tel`, `date`, `radio`, `checkbox`, `submit`, `reset`), `<select>` |
 | 17 | `17_form_controls.html` | Advanced Form Controls | `radio`, `checkbox`, `<select>`, `<textarea>` |
 | 18 | `18_html5_multimedia.html` | HTML5 Audio and Video | `<audio>`, `<video>`, `<source>`, `controls` |
+| 19 | `19_advanced_links.html` | Internal, Same-Page (Bookmark) & External Links | `<a>` (local files, `id` + `href="#id"` Top/Bottom, external URLs) |
 
 ---
 
@@ -51,7 +52,7 @@ Each practical introduces **one new HTML concept at a time** with explanatory co
 .
 ├── index.html   # Page layout, navigation bar, and container
 ├── style.css    # Styling, responsive layout, browser frames, and selection lock
-├── script.js    # All 18 practicals, canvas syntax renderer, and copy protection
+├── script.js    # All 19 practicals, canvas syntax renderer, and copy protection
 └── README.md    # Project documentation
 ```
 

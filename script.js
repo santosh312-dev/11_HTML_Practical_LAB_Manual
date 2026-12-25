@@ -670,7 +670,7 @@ const PRACTICALS = [
         </div>
       </div>`
   },
- {
+  {
     num: 19,
     file: "19_advanced_links.html",
     title: "Internal, Same-Page (Bookmark) & External Links",
@@ -723,22 +723,6 @@ const PRACTICALS = [
         <h3>2. Link to External Websites</h3>
         <p><a href="https://www.youtube.com/makeeasyy" target="_blank" style="color:blue; text-decoration:underline;">Open MakeEasy YouTube Channel</a></p>
         <p><a href="https://www.facebook.com/makeeasyyy" target="_blank" style="color:blue; text-decoration:underline;">Open MakeEasy Facebook Page</a></p>
-        <p style="margin:55px 0; color:#64748b;">Scroll down to reach the bottom section...</p>
-        <hr>
-        <h2>Bottom of the Web Page</h2>
-        <p style="margin-bottom:0;"><a href="javascript:void(0)" onclick="var b=document.getElementById('p19ScrollBox'); b.scrollTop=0;" style="color:blue; text-decoration:underline;">Go Back to Top ↑</a></p>
-      </div>`
-  },
-  outputHtml: `
-      <div id="p19ScrollBox" style="max-height:220px; overflow-y:auto; border:1px dashed #94a3b8; padding:12px; scroll-behavior:smooth;">
-        <h2 style="margin-top:0;">Top of the Web Page</h2>
-        <p><a href="javascript:void(0)" onclick="var b=document.getElementById('p19ScrollBox'); b.scrollTop=b.scrollHeight;" style="color:blue; text-decoration:underline;">Go to Bottom of Page ↓</a></p>
-        <hr>
-        <h3>1. Link to Own Web Page</h3>
-        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open Practical 1 (Own Page)</a></p>
-        <h3>2. Link to External Websites</h3>
-        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open YouTube</a></p>
-        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open Google</a></p>
         <p style="margin:55px 0; color:#64748b;">Scroll down to reach the bottom section...</p>
         <hr>
         <h2>Bottom of the Web Page</h2>

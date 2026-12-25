@@ -1,4 +1,4 @@
-// ===== All 18 Grade 11 (CDC Nepal) HTML Practicals =====
+// ===== All 19 Grade 11 (CDC Nepal) HTML Practicals =====
 const PRACTICALS = [
   {
     num: 1,
@@ -475,36 +475,92 @@ const PRACTICALS = [
   {
     num: 16,
     file: "16_form_basic.html",
-    title: "Basic HTML Form (Text, Password & Buttons)",
-    concept: "<form>, <input> (text, password, submit, reset)",
-    tabTitle: "Login Form",
+    title: "HTML Form (Inputs, Email, DOB, Gender, State & Hobbies)",
+    concept: "<form>, <input> (text, password, email, tel, date, radio, checkbox, submit, reset), <select>",
+    tabTitle: "Student Registration Form",
     code: [
       "<!DOCTYPE html>",
       "<html>",
       "<head>",
-      "    <title>Login Form</title>",
+      "    <title>Student Registration Form</title>",
       "</head>",
       "<body>",
-      "    <h3>Student Login</h3>",
+      "    <h3>Student Form</h3>",
       "    <form>",
       '        Username: <input type="text" name="user"><br><br>',
       "",
       '        <!-- type="password" hides typed characters as dots -->',
       '        Password: <input type="password" name="pass"><br><br>',
       "",
+      '        <!-- type="email" checks for valid email format (e.g. abc@gmail.com) -->',
+      '        Email: <input type="email" name="email" placeholder="student@example.com"><br><br>',
+      "",
+      '        <!-- type="tel" is used for phone/mobile numbers -->',
+      '        Mobile Number: <input type="tel" name="mobile" placeholder="98XXXXXXXX"><br><br>',
+      "",
+      '        <!-- type="date" displays a calendar date picker -->',
+      '        Date of Birth: <input type="date" name="dob"><br><br>',
+      "",
+      '        <!-- Same "name" lets the user select only ONE gender -->',
+      "        Gender:",
+      '        <input type="radio" name="gender" value="Male"> Male',
+      '        <input type="radio" name="gender" value="Female"> Female',
+      '        <input type="radio" name="gender" value="Other"> Other <br><br>',
+      "",
+      "        <!-- <select> creates a dropdown list for State/Province -->",
+      "        State / Province:",
+      '        <select name="state">',
+      "            <option>Koshi</option>",
+      "            <option>Madhesh</option>",
+      "            <option>Bagmati</option>",
+      "            <option>Gandaki</option>",
+      "            <option>Lumbini</option>",
+      "            <option>Karnali</option>",
+      "            <option>Sudurpashchim</option>",
+      "        </select><br><br>",
+      "",
+      "        <!-- Checkboxes allow selecting MULTIPLE hobbies -->",
+      "        Hobbies:",
+      '        <input type="checkbox" name="hobby" value="Reading"> Reading',
+      '        <input type="checkbox" name="hobby" value="Coding"> Coding',
+      '        <input type="checkbox" name="hobby" value="Music"> Music',
+      '        <input type="checkbox" name="hobby" value="Sports"> Sports <br><br>',
+      "",
       "        <!-- submit sends data; reset clears all fields -->",
-      '        <input type="submit" value="Login">',
+      '        <input type="submit" value="Submit">',
       '        <input type="reset" value="Clear">',
       "    </form>",
       "</body>",
       "</html>"
     ],
     outputHtml: `
-      <h3 style="margin-top:0;">Student Login</h3>
+      <h3 style="margin-top:0;">Student Form</h3>
       <form onsubmit="return false;">
         Username: <input type="text" style="padding:3px;"><br><br>
         Password: <input type="password" value="12345678" style="padding:3px;"><br><br>
-        <input type="submit" value="Login" style="padding:4px 12px;">
+        Email: <input type="email" placeholder="student@example.com" style="padding:3px;"><br><br>
+        Mobile Number: <input type="tel" placeholder="98XXXXXXXX" style="padding:3px;"><br><br>
+        Date of Birth: <input type="date" style="padding:3px;"><br><br>
+        Gender:
+        <label><input type="radio" name="demo_p16_gender"> Male</label>
+        <label><input type="radio" name="demo_p16_gender"> Female</label>
+        <label><input type="radio" name="demo_p16_gender"> Other</label><br><br>
+        State / Province:
+        <select style="padding:2px 6px;">
+          <option>Koshi</option>
+          <option>Madhesh</option>
+          <option>Bagmati</option>
+          <option>Gandaki</option>
+          <option>Lumbini</option>
+          <option>Karnali</option>
+          <option>Sudurpashchim</option>
+        </select><br><br>
+        Hobbies:
+        <label><input type="checkbox"> Reading</label>
+        <label><input type="checkbox"> Coding</label>
+        <label><input type="checkbox"> Music</label>
+        <label><input type="checkbox"> Sports</label><br><br>
+        <input type="submit" value="Submit" style="padding:4px 12px;">
         <input type="reset" value="Clear" style="padding:4px 12px;">
       </form>`
   },
@@ -612,6 +668,65 @@ const PRACTICALS = [
           <div class="mock-bar"><div class="mock-bar-fill"></div></div>
           <span>🔊</span>
         </div>
+      </div>`
+  },
+  {
+    num: 19,
+    file: "19_advanced_links.html",
+    title: "Internal, Same-Page (Bookmark) & External Links",
+    concept: '<a> with local files, id + href="#id" (Top/Bottom), and external URLs',
+    tabTitle: "Types of HTML Links",
+    code: [
+      "<!DOCTYPE html>",
+      "<html>",
+      "<head>",
+      "    <title>Types of HTML Links</title>",
+      "</head>",
+      "<body>",
+      '    <!-- id="top" marks the top section of this page -->',
+      '    <h2 id="top">Top of the Web Page</h2>',
+      "",
+      '    <!-- href="#bottom" jumps down to the element with id="bottom" -->',
+      '    <p><a href="#bottom">Go to Bottom of Page</a></p>',
+      "    <hr>",
+      "",
+      "    <!-- 1. Linking to your OWN web page in the same folder -->",
+      "    <h3>1. Link to Own Web Page</h3>",
+      '    <p><a href="01_basic_structure.html">Open Practical 1 (Own Page)</a></p>',
+      "",
+      "    <!-- 2. Linking to EXTERNAL websites -->",
+      "    <h3>2. Link to External Websites</h3>",
+      '    <p><a href="https://www.youtube.com" target="_blank">Open YouTube</a></p>',
+      '    <p><a href="https://www.google.com" target="_blank">Open Google</a></p>',
+      "",
+      "    <!-- Extra line breaks to make the page long enough to scroll -->",
+      "    <br><br><br><br><br><br><br><br><br><br>",
+      "    <p>Scroll down to reach the bottom section...</p>",
+      "    <br><br><br><br><br><br><br><br><br><br>",
+      "    <hr>",
+      "",
+      '    <!-- id="bottom" marks the bottom section of this page -->',
+      '    <h2 id="bottom">Bottom of the Web Page</h2>',
+      "",
+      '    <!-- href="#top" jumps back up to the element with id="top" -->',
+      '    <p><a href="#top">Go Back to Top</a></p>',
+      "</body>",
+      "</html>"
+    ],
+    outputHtml: `
+      <div id="p19ScrollBox" style="max-height:220px; overflow-y:auto; border:1px dashed #94a3b8; padding:12px; scroll-behavior:smooth;">
+        <h2 style="margin-top:0;">Top of the Web Page</h2>
+        <p><a href="javascript:void(0)" onclick="var b=document.getElementById('p19ScrollBox'); b.scrollTop=b.scrollHeight;" style="color:blue; text-decoration:underline;">Go to Bottom of Page ↓</a></p>
+        <hr>
+        <h3>1. Link to Own Web Page</h3>
+        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open Practical 1 (Own Page)</a></p>
+        <h3>2. Link to External Websites</h3>
+        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open YouTube</a></p>
+        <p><a href="javascript:void(0)" style="color:blue; text-decoration:underline;">Open Google</a></p>
+        <p style="margin:55px 0; color:#64748b;">Scroll down to reach the bottom section...</p>
+        <hr>
+        <h2>Bottom of the Web Page</h2>
+        <p style="margin-bottom:0;"><a href="javascript:void(0)" onclick="var b=document.getElementById('p19ScrollBox'); b.scrollTop=0;" style="color:blue; text-decoration:underline;">Go Back to Top ↑</a></p>
       </div>`
   }
 ];
@@ -844,7 +959,7 @@ window.toggleBrokenImg = function (btn) {
 // Controls
 modeBtn.addEventListener("click", () => {
   projectorMode = !projectorMode;
-  modeBtn.textContent = projectorMode ? "All 18 Practicals" : "Projector Mode";
+  modeBtn.textContent = projectorMode ? `All ${PRACTICALS.length} Practicals` : "Projector Mode";
   renderManual();
 });
 
@@ -890,7 +1005,7 @@ function showCopyToast() {
 
 ["copy", "cut", "contextmenu", "dragstart", "selectstart"].forEach((evt) => {
   document.addEventListener(evt, (e) => {
-    // Allow typing inside Practical 16 & 17 demo form inputs
+    // Allow typing/interacting inside Practical 16 & 17 demo form inputs
     if (e.target && /^(INPUT|TEXTAREA|SELECT)$/.test(e.target.tagName)) return;
     e.preventDefault();
     if (evt === "copy" || evt === "cut" || evt === "contextmenu") showCopyToast();
